@@ -1,0 +1,12 @@
+h1{
+    text-align: center;
+    color: #ad03de;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
